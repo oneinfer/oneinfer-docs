@@ -1,0 +1,34 @@
+{
+  "name": "meta/muse-glimmer-1.5",
+  "display_name": "Muse Glimmer 1.5",
+  "description": "A 30B multimodal model from Meta for agentic coding and tool use: reads text, images and video, with adjustable reasoning effort.",
+  "context_length": 1048576,
+  "input_modalities": [
+    "text",
+    "image",
+    "video"
+  ],
+  "output_modalities": [
+    "text"
+  ],
+  "tool_calling": true,
+  "providers": [
+    {
+      "provider": "deepinfra",
+      "provider_model_name": "meta-models/Muse-Glimmer-1.5-30B",
+      "prices": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.04
+      },
+      "price_link": "https://deepinfra.com/meta-models/Muse-Glimmer-1.5-30B"
+    }
+  ],
+  "sources": [
+    "https://deepinfra.com/meta-models/Muse-Glimmer-1.5-30B",
+    "https://dev.meta.ai/models/muse-glimmer",
+    "https://dev.meta.ai/docs/muse-glimmer",
+    "https://novita.ai/models-list?model=Meta%2FMuse-Glimmer-1.5-30B",
+    "https://dev.meta.ai/pricing"
+  ]
+}
